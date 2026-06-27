@@ -1,0 +1,20 @@
+# Python cache and virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and packaging outputs
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Local backups and generated app data
+Backup/
+wow_multibox_config.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
